@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Irai Natural Foods</title>
+    <meta
+      name="description"
+      content="How the Irai Natural Foods app collects, uses and protects your information."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600&display=swap"
+    />
+    <style>
+      :root {
+        --navy: #0c1c30;
+        --ground: #ffffff;
+        --panel: #f5f7f9;
+        --ink: #14202b;
+        --ink-2: #4a5a6a;
+        --rule: #dce3e9;
+        --leaf: #2f6b4f;
+        --body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        --display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        --tamil: 'Noto Sans Tamil', sans-serif;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --navy: #060f1a;
+          --ground: #0e1620;
+          --panel: #16202b;
+          --ink: #e6edf4;
+          --ink-2: #a3b2c1;
+          --rule: #26323d;
+          --leaf: #77c69b;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--ground);
+        color: var(--ink);
+        font-family: var(--body);
+        font-size: 17px;
+        line-height: 1.65;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      header {
+        background: var(--navy);
+        color: #f2f6fa;
+        padding: 44px 0 38px;
+      }
+
+      .wrap {
+        width: 100%;
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 0 22px;
+      }
+
+      .shop {
+        font-family: var(--tamil);
+        font-size: clamp(22px, 5.5vw, 30px);
+        font-weight: 600;
+        margin: 0;
+        color: #ffffff;
+      }
+
+      .shop-en {
+        font-family: var(--body);
+        font-size: 15px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #91a6bc;
+        margin: 6px 0 0;
+      }
+
+      h1 {
+        font-family: var(--display);
+        font-size: clamp(28px, 7vw, 40px);
+        font-weight: 600;
+        line-height: 1.15;
+        margin: 26px 0 10px;
+        color: #ffffff;
+      }
+
+      .updated {
+        font-size: 15px;
+        color: #a8bacd;
+        margin: 0;
+      }
+
+      main {
+        padding: 40px 0 72px;
+      }
+
+      .lede {
+        font-size: 18.5px;
+        color: var(--ink-2);
+        margin: 0 0 34px;
+      }
+
+      h2 {
+        font-family: var(--display);
+        font-size: 23px;
+        font-weight: 600;
+        margin: 40px 0 12px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+      }
+
+      h2:first-of-type {
+        border-top: 0;
+        padding-top: 0;
+        margin-top: 0;
+      }
+
+      h3 {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        margin: 26px 0 10px;
+      }
+
+      p {
+        margin: 0 0 14px;
+      }
+
+      .facts {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 6px 0 18px;
+        font-size: 16px;
+      }
+      .facts th,
+      .facts td {
+        text-align: left;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--rule);
+        vertical-align: top;
+      }
+      .facts th {
+        font-weight: 400;
+        color: var(--ink-2);
+        width: 60%;
+        padding-right: 16px;
+      }
+      .facts td {
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      .facts tr:last-child th,
+      .facts tr:last-child td {
+        border-bottom: 0;
+      }
+
+      ul {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 9px;
+      }
+
+      strong {
+        font-weight: 600;
+      }
+
+      .callout {
+        background: var(--panel);
+        border-left: 3px solid var(--leaf);
+        border-radius: 0 6px 6px 0;
+        padding: 16px 20px;
+        margin: 20px 0;
+      }
+      .callout p:last-child {
+        margin-bottom: 0;
+      }
+
+      .contact {
+        background: var(--panel);
+        border: 1px solid var(--rule);
+        border-radius: 8px;
+        padding: 22px;
+        margin-top: 12px;
+      }
+      .contact p {
+        margin: 0 0 6px;
+      }
+      .contact p:last-child {
+        margin-bottom: 0;
+      }
+      .contact a {
+        color: var(--leaf);
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .contact a:hover,
+      .contact a:focus {
+        text-decoration: underline;
+      }
+      .contact .entity {
+        font-weight: 600;
+      }
+      .contact .addr {
+        color: var(--ink-2);
+        margin: 10px 0 12px;
+      }
+      .contact .fssai {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid var(--rule);
+        font-size: 14.5px;
+        color: var(--ink-2);
+        letter-spacing: 0.02em;
+      }
+
+      .ta {
+        font-family: var(--tamil);
+      }
+
+      footer {
+        border-top: 1px solid var(--rule);
+        padding: 24px 0 44px;
+        color: var(--ink-2);
+        font-size: 14.5px;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--leaf);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="shop ta">இறை இயற்கை உணவுகள்</p>
+        <p class="shop-en">Irai Natural Foods</p>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: 20 August 2026</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <p class="lede">
+          This policy explains what the Irai Natural Foods Android app does, what information it
+          collects, why, and who else sees it. It describes the app as it actually works today —
+          nothing is claimed here that the app does not do.
+        </p>
+
+        <h2>About this app</h2>
+        <p>
+          Irai Natural Foods is the shop&rsquo;s own Android app. It is a shop, not a marketplace:
+          every product in it is made or packed by us, and orders come to us directly. There are no
+          other sellers, and there is no advertising anywhere in the app.
+        </p>
+        <p>
+          The whole app works in <strong>Tamil and English</strong>, and you can switch language at
+          any time from the Account page. Nothing is hidden behind one language.
+        </p>
+
+        <h3>What you can do in the app</h3>
+        <ul>
+          <li>
+            <strong>Browse and search the catalogue</strong> — every product shows its Tamil and
+            English name, pack size, price, photographs and whether it is in stock.
+          </li>
+          <li>
+            <strong>Choose a pack size.</strong> A product can come in more than one size, each with
+            its own price and its own stock count.
+          </li>
+          <li><strong>Keep a basket</strong> that is still there when you come back later.</li>
+          <li><strong>Save products to a wishlist</strong> to order another time.</li>
+          <li><strong>Apply a coupon code</strong> when the shop is running an offer.</li>
+          <li>
+            <strong>Save delivery addresses</strong> so you do not type them again, and mark one as
+            your default.
+          </li>
+          <li>
+            <strong>Place an order</strong> and see the total, the delivery fee and the GST included
+            in it before you confirm.
+          </li>
+          <li>
+            <strong>Follow the order</strong> as the shop confirms, packs, dispatches and delivers
+            it, and read your past orders at any time.
+          </li>
+          <li>
+            <strong>Write a review</strong> of something you have bought. The shop reads reviews
+            before they appear, so nothing is published automatically.
+          </li>
+          <li>
+            <strong>Get a notification</strong> when your order moves forward. Order updates are the
+            only thing we send — there are no marketing notifications.
+          </li>
+        </ul>
+
+        <h3>What the shop sells</h3>
+        <p>
+          Traditional, naturally made foods, organised into categories such as thokku varieties,
+          herbal salts, milk mixes and breakfast health mixes, honey products, natural sweeteners
+          and country sugar, millets, traditional rice, cold-pressed oils, pulses, spices, and
+          traditional snacks and sweets. What is listed and in stock changes over time — the app
+          always shows the current range.
+        </p>
+
+        <h3>How ordering works</h3>
+        <table class="facts">
+          <tr>
+            <th>GST, already included in the price shown</th>
+            <td>5%</td>
+          </tr>
+          <tr>
+            <th>Maximum quantity of one item per order</th>
+            <td>10</td>
+          </tr>
+          <tr>
+            <th>Delivery charge</th>
+            <td>confirmed per order</td>
+          </tr>
+        </table>
+        <p>
+          <strong
+            >The delivery charge is set by the shop for each order, not by a formula in the
+            app.</strong
+          >
+          Carriage depends on which town the order is going to and on how heavy it is, so a flat fee
+          would be wrong for most orders in one direction or the other. At checkout you see the
+          price of the goods, and the app tells you the shop will confirm the delivery charge — it
+          does not show you a number that is about to change. Once the shop enters it, your order
+          shows the charge and the final total.
+        </p>
+        <p>
+          There is no free-delivery threshold, and no charge is added silently: the amount always
+          appears on the order before you pay anything.
+        </p>
+        <p>
+          The price of the goods you see at checkout is the price that is charged. If a price or a
+          coupon changes while you are on the checkout screen, the order is refused and the screen
+          reloads rather than quietly charging you a different amount.
+        </p>
+
+        <h2>How you sign in</h2>
+        <p>
+          Customers sign in with <strong>Google Sign-In only</strong>. When you do, Google tells us
+          your email address and the name on your Google account. We never see or receive your
+          Google password.
+        </p>
+        <p>
+          The first time you sign in we also ask for your <strong>mobile number</strong>. It
+          identifies your account and is how the shop reaches you about a delivery.
+        </p>
+        <p>
+          Shop staff sign in with a mobile number and a password instead. That password is stored
+          only as an irreversible scrypt hash, never as text.
+        </p>
+        <div class="callout">
+          <p>
+            <strong>We do not send SMS messages and there is no OTP.</strong> The app previously
+            used SMS codes; that was withdrawn and no SMS provider is connected.
+          </p>
+        </div>
+
+        <h2>What we collect</h2>
+        <ul>
+          <li>
+            <strong>Mobile number</strong> — your account identity and the delivery contact number.
+          </li>
+          <li>
+            <strong>Name and email address</strong> — from your Google account when you sign in.
+          </li>
+          <li>
+            <strong>Delivery addresses</strong> — recipient name and mobile number, address lines,
+            landmark, city and pincode.
+          </li>
+          <li>
+            <strong>Orders</strong> — the products, quantities and prices you ordered, and the
+            status of each order over time.
+          </li>
+          <li>
+            <strong>Payment records</strong> — the amount and whether it has been paid. See the next
+            section for what we do <em>not</em> hold.
+          </li>
+          <li>
+            <strong>Basket and wishlist</strong> — so they are still there when you come back.
+          </li>
+          <li><strong>Reviews</strong> — the rating and words you write about a product.</li>
+          <li>
+            <strong>Notification token</strong> — an identifier your phone gives us so we can send
+            order updates.
+          </li>
+          <li><strong>Language preference</strong> — Tamil or English.</li>
+          <li>
+            <strong>Sign-in sessions</strong> — held as irreversible hashes, so the stored value
+            cannot be used to sign in as you.
+          </li>
+        </ul>
+        <p>
+          We do not collect your location, your contacts, your photos, or anything about the other
+          apps on your phone.
+        </p>
+
+        <h2>Payment, and UPI</h2>
+        <div class="callout">
+          <p>
+            <strong>Online payment is not switched on yet.</strong> Today you place the order in the
+            app and the money is collected when the goods are delivered. The app shows you no
+            payment options, because there are none to show.
+          </p>
+        </div>
+        <p>
+          <strong>UPI is the payment method we are moving to.</strong> When online payment is
+          switched on you will be able to pay by <strong>UPI</strong>, and by card where that is
+          supported. Those two are the only methods the app is built for.
+        </p>
+        <p>
+          The payment itself will be handled by a <strong>licensed payment gateway</strong>, and
+          this is the part that matters for your privacy:
+        </p>
+        <ul>
+          <li>
+            You will enter your UPI ID, or approve the payment inside your own UPI app, with the
+            <strong>gateway</strong> — not with us.
+          </li>
+          <li>
+            <strong
+              >We will never see or store your UPI PIN, your UPI ID, your card number, its expiry
+              date, its CVV, or any bank account detail.</strong
+            >
+            None of it reaches our systems at all.
+          </li>
+          <li>
+            All we keep is the <strong>amount</strong>, whether it
+            <strong>succeeded or failed</strong>, and a <strong>reference number</strong>, so the
+            payment can be matched to your order and refunded if it ever needs to be.
+          </li>
+        </ul>
+        <p>
+          This policy will be updated on the day online payment is switched on, and the date at the
+          top of the page will change with it.
+        </p>
+
+        <h2>Why we use it</h2>
+        <ul>
+          <li>To prepare, pack and deliver your order.</li>
+          <li>To tell you what is happening with your order.</li>
+          <li>To answer your questions and provide support.</li>
+          <li>To keep the sales and tax records the law requires us to keep.</li>
+        </ul>
+        <p>We do not use your information to advertise to you, and we do not profile you.</p>
+
+        <h2>Who else sees it</h2>
+        <ul>
+          <li>
+            <strong>The person delivering your order</strong> — the recipient name, address and
+            mobile number for that delivery, and nothing else.
+          </li>
+          <li>
+            <strong>Google</strong> — for Google Sign-In, and to deliver notifications to your phone
+            through Firebase Cloud Messaging.
+          </li>
+          <li>
+            <strong>A payment gateway</strong> — only once online payment is switched on, and only
+            to take the payment.
+          </li>
+          <li>
+            <strong>Our hosting providers</strong> — the app's server and database run on cloud
+            infrastructure operated by third parties on our behalf. They store the data but do not
+            use it.
+          </li>
+        </ul>
+        <p>
+          <strong
+            >We do not sell your information, and we do not share it for anyone else's
+            advertising.</strong
+          >
+        </p>
+
+        <h2>How long we keep it</h2>
+        <ul>
+          <li>
+            Your account and order history are kept while the account exists, and for as long as
+            sales and tax records must be retained.
+          </li>
+          <li>Sign-in sessions expire after 30 days, and immediately when you sign out.</li>
+          <li>
+            Your notification token is replaced when your phone issues a new one, and cleared when
+            you sign out.
+          </li>
+        </ul>
+
+        <h2>How it is protected</h2>
+        <ul>
+          <li>
+            Everything the app sends travels over an encrypted HTTPS connection. The app refuses
+            unencrypted connections.
+          </li>
+          <li>
+            Staff passwords are stored as scrypt hashes; sign-in tokens are stored as SHA-256
+            hashes. Neither can be reversed to the original value.
+          </li>
+          <li>
+            Sign-in tokens are short-lived and are replaced each time they are used, so a stolen one
+            stops working.
+          </li>
+          <li>Card, UPI and bank details are never stored, because we never receive them.</li>
+        </ul>
+
+        <h2>Your choices</h2>
+        <ul>
+          <li>You may ask us for a copy of the information we hold about you.</li>
+          <li>You may ask us to correct anything that is wrong.</li>
+          <li>
+            You may ask us to delete your account and its data. Records the law requires us to keep
+            are the one exception.
+          </li>
+          <li>
+            You can turn notifications off at any time in your phone's settings, without affecting
+            anything else.
+          </li>
+        </ul>
+        <p>To make any of these requests, call the number below.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          If this policy changes, the date at the top of this page changes with it. The same policy
+          is also readable inside the app, under Account.
+        </p>
+
+        <h2>Contact us</h2>
+        <p>
+          To ask about your information, to have it corrected, or to have your account closed, reach
+          us at any of these. A request by phone or WhatsApp is enough — there is no form to fill
+          in.
+        </p>
+        <div class="contact">
+          <p>
+            <strong class="ta">இறை இயற்கை உணவுகள்</strong> &nbsp;·&nbsp;
+            <strong>Irai Natural Foods</strong>
+          </p>
+          <p class="entity">IRAI Natural Food Products</p>
+          <p class="addr">
+            No. 555, Rajivgandhi Nagar,<br />
+            Mandabam Koot Road,<br />
+            Arpakkam &ndash; 631&nbsp;603,<br />
+            Tamil Nadu, India
+          </p>
+          <p>
+            Phone / WhatsApp:
+            <a href="tel:+916369899292">+91 63698 99292</a> &nbsp;·&nbsp;
+            <a href="tel:+917904450806">+91 79044 50806</a>
+          </p>
+          <p>Phone: <a href="tel:+919791617139">+91 97916 17139</a></p>
+          <p class="fssai">FSSAI licence 12425008002523</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">Irai Natural Foods · Privacy Policy · Last updated 20 August 2026</div>
+    </footer>
+  </body>
+</html>
